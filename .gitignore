@@ -1,0 +1,9 @@
+# Secrets: never commit
+**/.env
+**/.secret.local
+**/google-services.json
+!**/demo-*/google-services.json
+*.log
+**/node_modules/
+**/build/
+**/.dart_tool/
