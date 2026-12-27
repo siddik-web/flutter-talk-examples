@@ -1,0 +1,3 @@
+name: interview_snippets
+environment:
+  sdk: ^3.0.0
