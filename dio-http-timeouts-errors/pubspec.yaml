@@ -1,0 +1,5 @@
+name: dio_check
+environment:
+  sdk: ^3.0.0
+dependencies:
+  dio: ^5.4.0
