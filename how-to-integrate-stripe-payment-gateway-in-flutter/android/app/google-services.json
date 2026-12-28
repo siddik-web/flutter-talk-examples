@@ -10,7 +10,7 @@
         "mobilesdk_app_id": "1:000000000000:android:0000000000000000",
         "android_client_info": { "package_name": "com.example.how_to_integrate_stripe_payment_gateway_in_flutter" }
       },
-      "api_key": [ { "current_key": "AIzaSyDemoEmulatorOnlyKey00000000000000" } ],
+      "api_key": [ { "current_key": "demo-api-key" } ],
       "oauth_client": [],
       "services": { "appinvite_service": { "other_platform_oauth_client": [] } }
     }
